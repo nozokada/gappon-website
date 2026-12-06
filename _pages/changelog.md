@@ -16,6 +16,14 @@ include_in_header: true
 <br>
 
 ### `Latest`
+### **Version 8.4**
+Dec 6, 2026
+#### What's New
+- Fixed Copy (no furigana) for titles, introductions, chapter summaries and selections of more than one verse
+- Fixed the text selection menu (Look Up, Copy and more) sometimes not responding to taps on iOS 27
+
+<br>
+
 ### **Version 8.3**
 Nov 15, 2026
 #### What's New
@@ -367,6 +375,14 @@ ________
 <br>
 
 ### `Latest`
+### **Version 6.4**
+Dec 6, 2026
+#### What's New
+- Fixed Copy (no furigana) for titles, introductions, chapter summaries and selections of more than one verse
+- Added a message when the selected text can't be copied or highlighted
+
+<br>
+
 ### **Version 6.3**
 Nov 15, 2026
 #### What's New
@@ -629,6 +645,14 @@ Jun 14, 2017
 <br>
 
 ### `最新`
+### **バージョン 8.4**
+2026年12月6日
+#### 新機能
+- 「コピー（ルビなし）」で、題名、章の前の説明や概要、2節以上を選んだときもコピーできるようにしました
+- iOS 27 で、文字を選んだときのメニュー（調べる・コピーなど）を押しても反応しないことがある問題を修正
+
+<br>
+
 ### **バージョン 8.3**
 2026年11月15日
 #### 新機能
@@ -980,6 +1004,14 @@ ________
 <br>
 
 ### `最新`
+### **バージョン 6.4**
+2026年12月6日
+#### 新機能
+- 「コピー（ルビなし）」で、題名、章の前の説明や概要、2節以上を選んだときもコピーできるようにしました
+- コピーや印を付けることができない範囲を選んだとき、その旨を表示するようにしました
+
+<br>
+
 ### **バージョン 6.3**
 2026年11月15日
 #### 新機能
